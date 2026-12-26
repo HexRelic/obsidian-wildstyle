@@ -5,7 +5,7 @@
 # Wildstyle for Obsidian
 
 A graffiti paste-up for Obsidian: neon crew colours sprayed on a night wall, or slapped on chrome paper.
-Install it, tune it, and find out which corners of Obsidian it reaches. Version 1.0.0, for Obsidian 1.5.0 or later.
+Install it, tune it, and find out which corners of Obsidian it reaches. Version 1.0.1, for Obsidian 1.5.0 or later.
 
 - 📦 [Install](#install)
 - 🧱 [The layout model](#the-layout-model)
@@ -31,7 +31,7 @@ Everything is a CSS gradient. No stylesheet imports, no font downloads, no image
 
 ## Install
 
-**From Obsidian:** once Wildstyle is in the community directory, open Settings, Appearance, Themes, **Manage**, search for **Wildstyle** and install it. It updates from there too.
+**From Obsidian:** Wildstyle is in [Obsidian's directory](https://community.obsidian.md/themes/wildstyle). Open Settings, Appearance, Themes, **Manage**, search for **Wildstyle** and install it. It updates from there too.
 
 **By hand:**
 
